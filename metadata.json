@@ -1,0 +1,6 @@
+{
+  "name": "Indian Chess Academy",
+  "description": "Premium coaching, schedule tracking, and parent-student management platform for the Indian Chess Academy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
